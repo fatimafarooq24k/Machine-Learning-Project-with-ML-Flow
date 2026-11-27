@@ -7,7 +7,7 @@ where needed from here.
 
 #imports
 import os
-from box.exception import BoxValueError
+from box.exceptions import BoxValueError
 import yaml
 from src.mlProject import logger
 import json
@@ -33,7 +33,7 @@ def read_yaml(path_to_yaml: Path) -> ConfigBox:
 @ensure_annotations
 def create_directories(path_to_directories: list, verbose=True):
     for path in path_to_directories:
-        os.mkdir(path, existok=True)
+        os.makedirs(path, exist_ok=True)
         if verbose:
             logger.info(f"Created directory at {path}")
 

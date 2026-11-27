@@ -1,15 +1,15 @@
 pandas
-mlflow==2.2.2
+mlflow>=2.10.0
 notebook
 numpy
-sklearn
+scikit-learn
 matplotlib
 python-box==6.0.2
 pyYAML
 tqdm
-ensure==1.0.2
+ensure==1.0.4
 joblib
 types-PyYAML
 Flask
-Fas-Cors
+Flask-Cors
 -e . #install the current project in editable mode.
