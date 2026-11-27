@@ -11,7 +11,7 @@ logging.basicConfig(
 )
 
 #src folder will have the repo with this name
-project_name = "ML-Project"
+project_name = "mlProject"
 
 #project structure
 
