@@ -2,10 +2,11 @@ from urllib import request
 import os
 import requests
 import zipfile
-from src.mlProject import logger
-from src.mlProject.utils.common import get_size
+
+from mlProject import logger
+from mlProject.utils.common import get_size
 from pathlib import Path
-from src.mlProject.config.configuration import DataIngestionConfig
+from mlProject.config.configuration import DataIngestionConfig
 
 class DataIngestion:
     def __init__(self, config: DataIngestionConfig):
